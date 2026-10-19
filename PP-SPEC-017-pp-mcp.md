@@ -5,7 +5,7 @@
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
 **Author:** Nebulonium, Inc. / HACKERverse®  
-**License:** CC BY 4.0  
+**License:** Apache License 2.0  
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
 ---
@@ -435,4 +435,4 @@ This specification was authored by Nebulonium, Inc. and anchored to the NIST Ran
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under CC BY 4.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
+*© 2026 Nebulonium, Inc. Licensed under Apache License 2.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
