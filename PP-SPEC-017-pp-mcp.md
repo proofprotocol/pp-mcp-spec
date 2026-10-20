@@ -4,7 +4,7 @@
 **Status:** DRAFT  
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
-**Author:** Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Apache License 2.0  
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
@@ -408,7 +408,7 @@ All PP-MCP messages MUST include a version field:
 
 ## 13. Prior Art and Timestamps
 
-This specification was authored by Nebulonium, Inc. and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
+This specification was authored by Craig Thomas Ellrod and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
 
 ---
 
@@ -435,4 +435,4 @@ This specification was authored by Nebulonium, Inc. and anchored to the NIST Ran
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under Apache License 2.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
+*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*

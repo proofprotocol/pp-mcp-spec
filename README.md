@@ -62,9 +62,9 @@ Draft. Subject to change before v1.0.
 
 ## Authors
 
-Nebulonium, Inc. / HACKERverse®  
+Craig Thomas Ellrod  
 Craig Ellrod, Founder & CEO  
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under Apache License 2.0. ProofTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
+*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. ProofTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
