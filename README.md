@@ -67,4 +67,4 @@ Craig Ellrod, Founder & CEO
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. ProofTwin, ProofStamp, ProofRegister, Craig Ellrod, and Proof Economy are trademarks of Craig Thomas Ellrod.*
+*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. ProofTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
