@@ -19,7 +19,7 @@ preferred-citation:
   year: 2026
   month: 7
   publisher:
-    name: "Proof Economy Standards Alliance (PESA)"
+    name: "Zenodo"
   doi: 10.5281/zenodo.21404841
   url: "https://github.com/proofprotocol/pp-mcp-spec"
   license: Apache-2.0
