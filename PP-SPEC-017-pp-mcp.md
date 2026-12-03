@@ -5,7 +5,7 @@
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
 **Author:** Craig Thomas Ellrod  
-**License:** Apache License 2.0  
+**License:** CC BY 4.0 (earlier releases Apache License 2.0)  
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
 ---
@@ -435,4 +435,4 @@ This specification was authored by Craig Thomas Ellrod and anchored to the NIST 
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
+*© 2026 Craig Thomas Ellrod. Licensed under CC BY 4.0 (earlier releases Apache License 2.0). ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
