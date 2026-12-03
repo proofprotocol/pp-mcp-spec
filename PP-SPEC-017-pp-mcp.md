@@ -65,7 +65,7 @@ All terms defined in PP-SPEC-015 apply. Additional terms:
 │                                         │               │
 │                           PROOFTWIN ──[PP-MCP Proxy]──▶ ASC │
 │                                         │               │
-│                           PROOFTWIN ──[HV-Verdict]──▶ ARENA7 │
+│                           PROOFTWIN ──[PP-Verdict]──▶ ARENA7 │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -256,7 +256,7 @@ This verdict is included in the PTBR wire_layer record alongside ProofTwin's beh
 
 ---
 
-## 8. HV-Verdict Interface (ProofTwin → Arena7)
+## 8. PP-Verdict Interface (ProofTwin → Arena7)
 
 ProofTwin posts the completed PTBR to Arena7 at session end.
 
@@ -302,7 +302,7 @@ The Tool Profile declares what tools an agent or ASC exposes. Used by the ACR to
 
 ```json
 {
-  "schema_version": "HV-ATP-1.0",
+  "schema_version": "PP-ATP-1.0",
   "component_id": "agentwin-01",
   "component_type": "agent",
   "version": "1.0.0",

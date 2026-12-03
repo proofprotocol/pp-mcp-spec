@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 (identifiers)
+- Identifiers: legacy prefixes replaced with "PP-" (PP-MCP, PP-Verdict, PP-A2P).
+- Schema version string is now PP-ATP-1.0; readers SHOULD also accept the earlier identifier.
+
 ## 2026-12-02 (CC BY 4.0 release)
 - First CC BY 4.0 release (Proof Protocol License 1.1, Part A6): from the December 2, 2026 release, the specification text, schemas and test vectors are licensed under CC BY 4.0. The version number is unchanged; the release date identifies it. Earlier releases remain under the Apache License 2.0, and rights already granted under it are not withdrawn.
 - LICENSE.md A6: the Apache-to-CC BY cut-over for each Specification is its first CC BY 4.0 release named in CHANGELOG.md, not a single date.

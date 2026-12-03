@@ -1,6 +1,6 @@
 > **Zenodo DOI:** [10.5281/zenodo.21404841](https://doi.org/10.5281/zenodo.21404841) — Published 2026-07-16
 
-# PP-SPEC-017 · HV-MCP — Proof Protocol MCP Interface Standard
+# PP-SPEC-017 · PP-MCP — Proof Protocol MCP Interface Standard
 
 **Document ID:** PP-SPEC-017  
 **Version:** 0.1 - Draft  
@@ -12,18 +12,18 @@
 
 ## Cite as
 
-Ellrod, C. (2026). PP-SPEC-017: HV-MCP: Proof Protocol MCP Interface Standard.
+Ellrod, C. (2026). PP-SPEC-017: PP-MCP: Proof Protocol MCP Interface Standard.
 Zenodo. https://doi.org/10.5281/zenodo.21404841
 
 ---
 
 ## Abstract
 
-HV-MCP defines the standard interface contracts between the components of the Proof Protocol attestation stack: the Attack Corpus Runner (ACR), AgenTwin (agent under test), ProofTwin (attestation layer), and the Agent Security Control (ASC).
+PP-MCP defines the standard interface contracts between the components of the Proof Protocol attestation stack: the Attack Corpus Runner (ACR), AgenTwin (agent under test), ProofTwin (attestation layer), and the Agent Security Control (ASC).
 
 Any component that implements this interface is interoperable with the Proof Protocol stack and eligible for ProofStamp™ certification testing.
 
-HV-MCP is built on the Model Context Protocol (MCP) and extends it with session lifecycle, behavioral attestation, and proof record fields required for cryptographically anchored SUT-level certification.
+PP-MCP is built on the Model Context Protocol (MCP) and extends it with session lifecycle, behavioral attestation, and proof record fields required for cryptographically anchored SUT-level certification.
 
 ---
 
