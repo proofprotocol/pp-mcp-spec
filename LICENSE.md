@@ -1,277 +1,156 @@
-# Proof Protocol License 1.1
+Creative Commons Attribution 4.0 International
 
-**Version:** 1.1 (supersedes 1.0 of October 19, 2026)
-**Effective Date:** October 23, 2026
-**Licensor:** Craig Thomas Ellrod, an individual ("Licensor")
-**Contact:** CraigEllrod@gmail.com
+ Creative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Commons makes its licenses and related information available on an “as-is” basis. Creative Commons gives no warranties regarding its licenses, any material licensed under their terms and conditions, or any related information. Creative Commons disclaims all liability for damages resulting from their use to the fullest extent possible.
 
-This License has four parts. Part A covers the open Specifications. Part B covers the closed Software, in both the Free Tier and the Commercial Edition. Part C covers Proofs, the Ledger, the Marks and the Code of Ethics. Part D contains general terms that apply to all parts.
+Using Creative Commons Public Licenses
 
-`SPDX-License-Identifier: LicenseRef-ProofProtocol-1.1` (this License as a whole). Specifications: `CC-BY-4.0` for versions released on or after October 23, 2026; `Apache-2.0` for earlier versions (A6). Software: `LicenseRef-ProofProtocol-Proprietary`.
+Creative Commons public licenses provide a standard set of terms and conditions that creators and other rights holders may use to share original works of authorship and other material subject to copyright and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses.
 
----
+Considerations for licensors: Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC-licensed material, or material used under an exception or limitation to copyright. More considerations for licensors.
 
-## 1. Definitions
+Considerations for the public: By using one of our public licenses, a licensor grants the public permission to use the licensed material under specified terms and conditions. If the licensor’s permission is not necessary for any reason–for example, because of any applicable exception or limitation to copyright–then that use is not regulated by the license. Our licenses grant only permissions under copyright and certain other rights that a licensor has authority to grant. Use of the licensed material may still be restricted for other reasons, including because others have copyright or other rights in the material. A licensor may make special requests, such as asking that all changes be marked or described. Although not required by our licenses, you are encouraged to respect those requests where reasonable. More considerations for the public.
 
-**"Specifications"** means the Proof Protocol specifications published by Licensor, including specification text, schemas, examples, test vectors and conformance suites, each identified by a specification ID and version.
+Creative Commons Attribution 4.0 International Public License
 
-**"Software"** means all software, code, binaries, containers, services, tools and modules made available by Licensor, in source or object form, hosted or customer-deployed, including any verifier Licensor provides, and all updates.
+By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution 4.0 International Public License ("Public License"). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.
 
-**"Free Tier"** means use of the Software without charge, subject to the limits Licensor publishes for the Free Tier.
+Section 1 – Definitions.
 
-**"Commercial Edition"** means use of the Software under a paid Order Form.
+     a.	Adapted Material means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image.
 
-**"Entitlement"** means the scope of permitted use (features, volume, seats, environments, term) granted by the Free Tier documentation or by an Order Form.
+     b.	Adapter's License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License.
 
-**"Order Form"** means a signed order, quote or master agreement between Licensor and You that references this License.
+     c.	Copyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights.
 
-**"Proof"** means a record produced by the Software of an observed outcome of a test run, including evidence, Proof Correlation ID, trust rung, run context and any attestation signature applied by Licensor.
+     d.	Effective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.
 
-**"Ledger"** means Licensor's append-only, tamper-evident record of test runs and Proofs.
+     e.	Exceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material.
 
-**"Marks"** means the names, logos and badges of Licensor, including "Proof Protocol", "Proof Controller", "ProofStamp" and any proof or conformance mark.
+     f.	Licensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License.
 
-**"Conforming Implementation"** means an implementation that implements all mandatory (MUST) requirements of a specific version of a Specification and passes that version's published conformance suite.
+     g.	Licensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license.
 
-**"Code of Ethics"** means the Proof Economy Code of Ethics as stated in ETHICS.md, including the Founding Principles published at https://proofeconomy.foundation.
+     h.	Licensor means the individual(s) or entity(ies) granting rights under this Public License.
 
-**"Committed Claims"** means the patent claims Licensor lists as committed for a specific Specification version in PATENT-SCHEDULE.md.
+     i.	Share means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.
 
-**"Reserved Claims"** means all Licensor patent claims that are not Committed Claims.
+     j.	Sui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.
 
-**"You"** means the individual or entity accepting this License, and **"Your"** has the matching meaning.
+     k.	You means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning.
 
----
+Section 2 – Scope.
 
-## PART A. SPECIFICATIONS (OPEN)
+     a.	License grant.
 
-### A1. License
+          1. Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to:
 
-The text of the Specifications is licensed under the Creative Commons Attribution 4.0 International License (`SPDX-License-Identifier: CC-BY-4.0`). The license is in LICENSE-CC-BY-4.0.md and its legal code at https://creativecommons.org/licenses/by/4.0/legalcode. As that license states in its Section 2(b)(2), it grants no patent or trademark rights. Patent rights are governed only by A2 and PATENT-SCHEDULE.md, and rights in the Marks only by A3. Nothing in Parts B through D restricts Your rights in the Specification text under CC BY 4.0.
+               A. reproduce and Share the Licensed Material, in whole or in part; and
 
-### A2. Patent Commitment
+               B. produce, reproduce, and Share Adapted Material.
 
-(a) **Commitment.** Licensor commits not to assert Committed Claims against any Conforming Implementation of the Specification version for which those claims are listed, for the making, use, sale, offer for sale, import or distribution of that Conforming Implementation. This commitment is royalty-free, worldwide, non-exclusive and irrevocable except as stated in A2(c).
+          2. Exceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions.
 
-(b) **Scope.** The commitment covers only Conforming Implementations and only the Committed Claims listed for that version. It does not cover partial or modified implementations, other versions, or Reserved Claims. Implementing subject matter covered by Reserved Claims requires a separate license from Licensor.
+          3. Term. The term of this Public License is specified in Section 6(a).
 
-(c) **Defensive Termination.** The commitment terminates as to You if You or Your affiliate asserts a patent claim against Licensor, or against any party for making or using a Conforming Implementation, alleging infringement relating to the Specifications or to Proofs.
+          4. Media and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a)(4) never produces Adapted Material.
 
-(d) **Schedule.** PATENT-SCHEDULE.md lists the Committed Claims and Reserved Claims for each Specification version.
+          5. Downstream recipients.
 
-(e) **Sole patent terms.** For Specification versions licensed under CC BY 4.0, this commitment is the only patent permission Licensor grants. No patent license is granted by implication, estoppel or otherwise. For earlier versions licensed under the Apache License, Version 2.0, A6 applies.
+               A. Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License.
 
-### A3. Marks and Conformance
+               B. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.
 
-(a) Neither CC BY 4.0 nor the Apache License, Version 2.0 grants any rights in the Marks.
+          6.  No endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i).
 
-(b) You may state that an implementation is "Proof Protocol Conformant", or use any conformance mark, only if it is a Conforming Implementation and only as permitted by the Mark Usage Policy.
+b. Other rights.
 
-(c) You may fork and modify the Specifications, but a modified version must not use the Marks or any confusingly similar name, and must state clearly that it is not the original Specification.
+          1. Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise.
 
-(d) Consistent with the Code of Ethics principle that the body writing specifications does not certify, Licensor may transfer administration of conformance testing and conformance marks to an independent standards body, such as the Proof Economy Standards Alliance (PESA). On transfer, references to Licensor in A3(b) mean that body. Issuance of ProofStamps is not part of any such transfer and remains with Licensor under C9.
+          2. Patent and trademark rights are not licensed under this Public License.
 
-### A4. Contributions
+          3. To the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties.
 
-(a) Contributions to the Specification text are made under CC BY 4.0. A contribution grants no patent license except the commitment in A4(c).
+Section 3 – License Conditions.
 
-(b) Each contribution must carry a Developer Certificate of Origin sign-off (`Signed-off-by:`).
+Your exercise of the Licensed Rights is expressly made subject to the following conditions.
 
-(c) Each contributor grants, for its contribution, the same patent commitment Licensor grants in A2, on the same terms.
+     a.	Attribution.
 
-(d) Each contribution must declare its AI and human contribution as required by AI_DISCLOSURE.md and ai_disclosure.json.
+          1. If You Share the Licensed Material (including in modified form), You must:
 
-### A5. Attribution
+               A. retain the following if it is supplied by the Licensor with the Licensed Material:
 
-NOTICE.md, which provides the attribution CC BY 4.0 Section 3(a) requires and must be retained in all redistributions, identifies Craig Thomas Ellrod (ORCID iD 0009-0004-1058-7666) as the original inventor and author of the Proof Protocol, and records the Zenodo DOI for each Specification. This attribution may not be removed or altered. Later contributors may be added beneath it.
+                    i. identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated);
 
-### A6. Earlier Versions
+                    ii. a copyright notice;
 
-(a) Specification versions released before October 23, 2026, or before the first CC BY 4.0 release that a Specification's CHANGELOG.md names, were released under the Apache License, Version 2.0 (LICENSE-APACHE-2.0.md). Rights already granted in those versions are not withdrawn.
+                    iii. a notice that refers to this Public License;
 
-(b) Later versions are licensed under CC BY 4.0 only. Material first published in such a version, including any material that also appears in an earlier version, is not licensed under the Apache License, Version 2.0 by reason of its publication in the later version.
+                    iv.	a notice that refers to the disclaimer of warranties;
 
-(c) Each Specification's CHANGELOG.md names the first version licensed under CC BY 4.0.
+                    v. a URI or hyperlink to the Licensed Material to the extent reasonably practicable;
 
----
+               B. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and
 
-## PART B. SOFTWARE (CLOSED)
+               C. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.
 
-### B1. Ownership
+          2. You may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information.
 
-The Software is proprietary to Licensor and is licensed, not sold. Licensor and its licensors retain all right, title and interest in the Software. No source code is licensed. Software files carry `SPDX-License-Identifier: LicenseRef-ProofProtocol-Proprietary`.
+          3. If requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable.
 
-### B2. Free Tier Grant
+          4. If You Share Adapted Material You produce, the Adapter's License You apply must not prevent recipients of the Adapted Material from complying with this Public License.
 
-Subject to this License, Licensor grants You a non-exclusive, non-transferable, non-sublicensable, revocable license to use the Software within the Free Tier Entitlement for Your own internal purposes. The Free Tier is provided without support, service levels or guaranteed availability, and Licensor may change or end the Free Tier at any time.
+Section 4 – Sui Generis Database Rights.
 
-### B3. Commercial Edition Grant
+Where the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material:
 
-Subject to this License and payment of fees, Licensor grants You a non-exclusive, non-transferable, non-sublicensable license, for the term stated in the Order Form, to use the Software within the Entitlement stated in the Order Form. The Order Form may permit hosted use, deployment in Your own cloud account ("Customer-Deployed"), or both, and may permit use by Your named partners or affiliates.
+     a.	for the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database;
 
-### B4. Restrictions
+     b.	if You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material; and
 
-Except as expressly permitted by an Order Form, You must not:
+     c.	You must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database.
+For the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights.
 
-- (a) copy, modify, translate or create derivative works of the Software;
-- (b) reverse engineer, decompile or disassemble the Software, except to the extent applicable law expressly permits despite this restriction;
-- (c) distribute, sublicense, rent, lease, lend, resell or transfer the Software;
-- (d) offer the Software, or any of its functionality, to third parties as a hosted or managed service;
-- (e) use the Software to build a competing product or service;
-- (f) bypass, disable or interfere with license keys, usage limits, metering, the Ledger or attestation signing;
-- (g) remove or alter any proprietary, attribution or license notice; or
-- (h) exceed Your Entitlement.
+Section 5 – Disclaimer of Warranties and Limitation of Liability.
 
-### B5. Customer-Deployed Software
+     a.	Unless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.
 
-If You run the Software in Your own environment:
+     b.	To the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.
 
-- (a) attestation signing keys and the out-of-band witness remain under Licensor's control, or that of a party Licensor designates, outside Your trust boundary;
-- (b) You must not access, extract, copy or replicate signing keys, or produce or alter any attestation;
-- (c) You must allow the Software to transmit run records to the Ledger; and
-- (d) You are responsible for Your cloud accounts, credentials and third-party service costs, including model provider keys.
+     c.	The disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.
 
-### B6. Third-Party Components
+Section 6 – Term and Termination.
 
-The Software may include third-party components licensed under their own terms, listed in the third-party notices distributed with the Software. Those terms govern those components.
+     a.	This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.
 
-### B7. Updates and Support
+     b.	Where Your right to use the Licensed Material has terminated under Section 6(a), it reinstates:
 
-Licensor may provide updates at its discretion. Support and service levels apply only to the Commercial Edition and only as stated in the Order Form.
+          1. automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or
 
-### B8. Feedback
+          2. upon express reinstatement by the Licensor.
 
-If You provide suggestions or feedback about the Software or Specifications, Licensor may use them without restriction or obligation.
+     c.	For the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License.
 
----
+     d.	For the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License.
 
-## PART C. PROOFS, LEDGER AND MARKS
+     e.	Sections 1, 5, 6, 7, and 8 survive termination of this Public License.
 
-### C1. Proof Integrity
+Section 7 – Other Terms and Conditions.
 
-- (a) You control the test scenario. You do not control the outcome.
-- (b) Every test run is recorded in the Ledger, whether it passes or fails.
-- (c) You must not edit, rescore, suppress, fabricate or misrepresent any Proof or Ledger record.
+     a.	The Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed.
 
-### C2. Publication
+     b.	Any arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License.
 
-- (a) You may publish or share any Proof generated under Your Entitlement, or choose not to publish it.
-- (b) Any published Proof must be complete, unaltered, and display its trust rung and run context (for example, "run 7 of 20; 18 passed").
-- (c) Licensor will not publish a Proof that identifies You without Your consent, except as needed to respond to a misrepresentation under C3.
+Section 8 – Interpretation.
 
-### C3. Revocation
+     a.	For the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License.
 
-Licensor may revoke a Proof, and record the revocation in the Ledger, if the Proof is altered, misrepresented, quoted out of context, published without its trust rung, or obtained in breach of this License. Licensor may publish the fact and reason of a revocation.
+     b.	To the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions.
 
-### C4. Reliance
+     c.	No term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor.
 
-A Proof attests only to the outcome observed in the stated environment, at the stated time, at the stated trust rung. A Proof is not a warranty, certification or guarantee that any product is secure or fit for any purpose. No person other than You is a third-party beneficiary of this License, and any person who relies on a Proof does so at their own risk, subject to Part D.
+     d.	Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority.
 
-### C5. Data Rights
+Creative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the “Licensor.” Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark “Creative Commons” or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses.
 
-You grant Licensor a perpetual, worldwide, royalty-free right to use telemetry, test outcomes and run records generated by the Software in de-identified or aggregated form to improve the Software, refine the Specifications and methodology, conduct and publish research, and build Licensor's outcome corpus. Licensor will not identify You in such use without Your consent. Personal data is handled under Licensor's Privacy Policy and any data processing agreement in the Order Form.
-
-### C6. Free Tier Proofs
-
-Proofs generated under the Free Tier carry the trust rung, labeling and volume limits stated in the Free Tier documentation.
-
-### C7. Marks
-
-You may use the Marks only as permitted by the Mark Usage Policy. Licensor may suspend or end Your right to use any proof or conformance mark if You breach this License, the Mark Usage Policy or the Code of Ethics.
-
-### C8. Code of Ethics
-
-- (a) Your use of the Software, Proofs, the Ledger and the Marks is conditioned on compliance with the Code of Ethics in ETHICS.md.
-- (b) If You materially breach the Code of Ethics, Licensor may, after written notice: revoke affected Proofs under C3; suspend or end Your use of the Marks under C7; suspend or terminate Your rights under Part B; and refer the matter to PESA or another independent body named in ETHICS.md.
-- (c) Licensor is bound by the Code of Ethics in issuing Proofs, operating the Ledger and administering the Marks. Anyone may report a suspected breach by Licensor as stated in ETHICS.md.
-- (d) Rights in the Specification text under CC BY 4.0, or under the Apache License, Version 2.0 for earlier versions, are not conditioned on the Code of Ethics and cannot be terminated for a breach of it. That limit does not extend to use of the Marks under A3.
-
-
-### C9. ProofStamp
-
-- (a) Only Licensor, or a party Licensor authorizes in writing, may issue a ProofStamp.
-- (b) A Conforming Implementation may produce its own test records and Proofs, but must not call them ProofStamps, display the ProofStamp mark, or present them as issued or endorsed by Licensor.
-- (c) A ProofStamp is valid only if its authorization token verifies against the issuer public key Licensor publishes.
-
----
-
-## PART D. GENERAL
-
-### D1. Term and Termination
-
-This License continues until terminated. Licensor may terminate Free Tier use at any time. Either party may terminate the Commercial Edition as stated in the Order Form, or on written notice if the other party materially breaches and does not cure within 30 days. On termination, Your rights under Part B end and You must stop using the Software. Your rights under Part A survive, except as stated in A2(c). Parts C1, C3, C4, C5, C8 and D survive termination. Proofs issued before termination remain in the Ledger.
-
-### D2. Disclaimer of Warranties
-
-EXCEPT AS EXPRESSLY STATED IN AN ORDER FORM, THE SPECIFICATIONS, SOFTWARE AND PROOFS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED, OR THAT ANY PRODUCT TESTED WILL PERFORM AS A PROOF DESCRIBES IN ANY OTHER ENVIRONMENT.
-
-### D3. Limitation of Liability
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE, DATA OR GOODWILL, ARISING FROM THIS LICENSE, THE SOFTWARE OR ANY PROOF. LICENSOR'S TOTAL LIABILITY WILL NOT EXCEED THE GREATER OF (A) THE FEES YOU PAID LICENSOR IN THE 12 MONTHS BEFORE THE CLAIM AROSE, OR (B) ONE HUNDRED U.S. DOLLARS (US$100).
-
-### D4. Indemnity
-
-You will defend and indemnify Licensor against third-party claims arising from Your misrepresentation, alteration or misuse of a Proof, or Your breach of Part B or Part C.
-
-### D5. Confidentiality
-
-Non-public information about the Software, including its architecture, methods and performance, is Licensor's confidential information. You must protect it with at least reasonable care and use it only to exercise Your rights under this License. Additional confidentiality terms may be stated in the Order Form.
-
-### D6. Export and Compliance
-
-You must comply with all applicable export control and sanctions laws in using the Software.
-
-### D7. Governing Law and Venue
-
-This License is governed by the laws of the State of Colorado, without regard to its conflict of laws rules. The state and federal courts located in Colorado have exclusive jurisdiction over any dispute arising from this License, and each party consents to that jurisdiction.
-
-### D8. Assignment
-
-You may not assign this License without Licensor's prior written consent. Licensor may assign this License, in whole or in part, to an affiliate or to any successor to its business or assets, including by merger, reorganization or asset transfer.
-
-### D9. Order of Precedence
-
-If there is a conflict: (1) a signed Order Form controls over Parts B through D for the Commercial Edition; (2) this License controls over the Mark Usage Policy and Free Tier documentation; and (3) CC BY 4.0 controls for the Specification text, and the Apache License, Version 2.0 for earlier versions under A6, except that patent rights are governed only by A2 and rights in the Marks only by A3.
-
-### D10. Entire Agreement and Miscellaneous
-
-This License, together with any Order Form and the documents it references, is the entire agreement on its subject and supersedes all prior licenses Licensor issued for the same Software and Specifications. Specification versions released before October 23, 2026 remain licensed under the Apache License, Version 2.0 as stated in A6; versions released on or after that date are licensed under CC BY 4.0. All prior versions of the Software remain proprietary under Part B. If any provision is unenforceable, the rest remains in effect. A waiver must be in writing. Notices to Licensor go to CraigEllrod@gmail.com.
-
-### D11. Versions
-
-Licensor may publish new versions of this License. Each Specification version and each Order Form identifies the License version that applies to it.
-
----
-
-## Referenced Documents
-
-| Document | Purpose |
-|---|---|
-| LICENSE.md | This License |
-| LICENSE-CC-BY-4.0.md | CC BY 4.0 (Specification text, current and future versions) |
-| LICENSE-APACHE-2.0.md | Apache License, Version 2.0, full text (Specification versions before October 23, 2026, A6) |
-| ETHICS.md | Proof Economy Code of Ethics and Licensor ethics commitments |
-| NOTICE.md | Inventor attribution, ORCID, Zenodo DOIs |
-| PATENT-SCHEDULE.md | Committed and Reserved Claims per Specification version |
-| TRADEMARKS.md (Mark Usage Policy) | Use of Marks and conformance claims |
-| CONTRIBUTING.md | DCO and contributor patent commitment |
-| AI_DISCLOSURE.md / ai_disclosure.json | AI and human contribution declarations |
-| Third-party notices (distributed with the Software) | Third-party components in the Software |
-| Free Tier documentation | Free Tier Entitlement, limits and Proof labeling |
-| Order Form / MSA | Commercial Edition terms |
-| Privacy Policy | Personal data handling |
-
-## SPDX Identifiers
-
-| Material | Identifier |
-|---|---|
-| This License as a whole | `LicenseRef-ProofProtocol-1.1` |
-| Specification text, schemas, test vectors (on or after October 23, 2026) | `CC-BY-4.0` |
-| Specification versions before October 23, 2026 | `Apache-2.0` |
-| All Software (Free Tier and Commercial Edition) | `LicenseRef-ProofProtocol-Proprietary` |
-
----
-
-*AI disclosure: this License was drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed and adopted it.*
-
-Copyright (c) 2026 Craig Thomas Ellrod. All rights reserved, except as licensed under Part A.
+Creative Commons may be contacted at creativecommons.org.

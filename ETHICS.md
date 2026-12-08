@@ -8,7 +8,7 @@
 **Effective Date:** October 19, 2026
 **Adopted by:** Craig Thomas Ellrod
 **Applies to:** every Proof Protocol and Proof Controller repository, the Software, every Proof issued, the Ledger and the Marks
-**Enforced by:** LICENSE.md, Part C8
+**Enforced by:** Craig Thomas Ellrod's own commitments and the license terms of their products. This Code does not limit anyone's rights in the Specifications under CC BY 4.0.
 
 ---
 
@@ -64,7 +64,7 @@ Craig Thomas Ellrod adopts the Founding Principles of the Proof Economy Foundati
 
 ### 3.6 Data
 
-- Customer telemetry and outcomes are used only in de-identified or aggregated form, as stated in LICENSE.md C5.
+- Customer telemetry and outcomes are used only in de-identified or aggregated form.
 - No customer is identified in published research without consent.
 
 ### 3.7 Fair Dealing
@@ -78,9 +78,9 @@ Craig Thomas Ellrod adopts the Founding Principles of the Proof Economy Foundati
 Craig Thomas Ellrod writes the Proof Protocol specifications and also issues Proofs, and their customers are often the vendors being tested. That sits against Principles 1 and 5. They handle it this way:
 
 - **Proofs are attestations of observed outcomes, not certifications.** A Proof states what happened, where, when and at what trust rung. It does not certify a product.
-- **Conformance testing and conformance marks will move to an independent body,** such as the Proof Economy Standards Alliance (PESA), as provided in LICENSE.md A3(d). Until then, conformance is decided only by the published conformance suite, which anyone can run.
+- **Conformance testing and conformance marks will move to an independent body,** such as the Proof Economy Standards Alliance (PESA),. Until then, conformance is decided only by the published conformance suite, which anyone can run.
 - **Vendor-funded work is labeled as such** on every Proof and publication it produces.
-- **ProofStamp issuance stays with Craig Thomas Ellrod** (LICENSE.md C9). What moves to an independent body is conformance testing and conformance marks, not the ProofStamp.
+- **ProofStamp issuance stays with Craig Thomas Ellrod.** What moves to an independent body is conformance testing and conformance marks, not the ProofStamp.
 
 This section stays in place until the transfer is complete, and each change to it is recorded in CHANGELOG.md.
 
@@ -106,7 +106,7 @@ Anyone may report a suspected breach by Craig Thomas Ellrod, a customer or a con
 
 ## 7. Enforcement
 
-Breach of this document is handled under LICENSE.md, Part C8. Remedies include revoking affected Proofs, suspending or ending use of the Marks, terminating rights to the Software, and referral to PESA. Rights in the Specification text under CC BY 4.0, or under the Apache License, Version 2.0 for earlier releases, are not affected.
+Breach of this document by a user of Craig Thomas Ellrod's products is handled under the license terms of those products. Remedies include revoking affected Proofs, suspending or ending use of the Marks, terminating rights to the Software, and referral to PESA. Rights in the Specification text under CC BY 4.0 are not affected.
 
 ## 8. Changes
 

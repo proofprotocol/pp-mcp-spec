@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-017  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** CC BY 4.0 (earlier releases Apache License 2.0)  
+**License:** CC BY 4.0  
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/pp-mcp-spec  
 **Published:** 2026-07-16  
@@ -67,4 +67,4 @@ Craig Ellrod, Founder & CEO
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under CC BY 4.0 (earlier releases Apache License 2.0). ProofTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
+*© 2026 Craig Thomas Ellrod. Licensed under CC BY 4.0. ProofTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
